@@ -1,4 +1,4 @@
-# zinder-digital-pr-sentation- 
+# zinder-digital-prsentation
 
 # Zinder Digital
 
