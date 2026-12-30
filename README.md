@@ -2,7 +2,7 @@
 
 # Zinder Digital
 
-**Des solutions numériques pour faire grandir votre activité.**
+Des solutions numériques pour faire grandir votre activité.
 
 Zinder Digital est un projet entrepreneurial numérique basé à Zinder, au Niger. Son objectif est d'accompagner les entrepreneurs, commerçants, indépendants et petites entreprises dans leur développement grâce à des solutions numériques adaptées à leurs besoins.
 
